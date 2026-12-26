@@ -1,6 +1,8 @@
 # Ótica Rissas
 
-Catálogo comercial online da Ótica Rissas, criado para apresentar os produtos da loja de forma simples e organizada. O cliente pode navegar pelo catálogo, buscar itens, adicionar produtos ao carrinho e enviar o pedido pelo WhatsApp.
+![Tela inicial do catálogo da Ótica Rissas](https://s0.wp.com/mshots/v1/https%3A%2F%2Fadalbertojr-code.github.io%2Fotica-rissas%2F?w=1200)
+
+Catálogo comercial online da Ótica Rissas, criado para apresentar os produtos da loja de forma simples e facilitar o contato com os clientes.
 
 ## Demonstração
 
@@ -41,8 +43,12 @@ Depois acesse `http://localhost:8000` no navegador.
 
 ## Estrutura do projeto
 
-- `index.html` — página principal do catálogo
-- `style.css` — estilos da interface
-- `script.js` — interações, carrinho e envio do pedido
-- `produtos.js` — dados dos produtos do catálogo
-- `assets/` — arquivos e imagens do projeto
+- `index.html`: página principal do catálogo
+- `style.css`: estilos da interface
+- `script.js`: interações, carrinho e envio do pedido
+- `produtos.js`: dados dos produtos do catálogo
+- `assets/`: arquivos e imagens do projeto
+
+## Autor
+
+Desenvolvido por [Adalberto Júnior](https://github.com/adalbertojr-code).
